@@ -1,0 +1,199 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: lavender;
+}
+
+#container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    gap: 30px;
+    padding: 30px 0;
+}
+
+#left {
+    width: 65%;
+    background-color: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px gray;
+}
+
+#right {
+    width: 35%;
+    background-color: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px gray;
+}
+
+h1 {
+    text-align: center;
+    color: #312e81;
+    margin-bottom: 25px;
+}
+
+h2 {
+    text-align: center;
+    color: #4338ca;
+}
+
+#currentDay {
+    background-color: #e0e7ff;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+p {
+    font-size: 16px;
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    border: 2px solid #c7d2fe;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+textarea {
+    width: 90%;
+    height: 80px;
+    padding: 12px;
+    border: 2px solid #c7d2fe;
+    border-radius: 8px;
+    font-size: 15px;
+    resize: none;
+}
+
+button {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 9px;
+    background-color: #4f46e5;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #312e81;
+    transform: scale(1.05);
+}
+
+#addButton {
+    background-color: #16a34a;
+    font-size: 16px;
+}
+
+#addButton:hover {
+    background-color: #15803d;
+}
+
+#feedbackButton {
+    background-color: #f59e0b;
+}
+
+#feedbackButton:hover {
+    background-color: #d97706;
+}
+
+#mondayBtn,
+#tuesdayBtn,
+#wednesdayBtn,
+#thursdayBtn,
+#fridayBtn,
+#saturdayBtn,
+#sundayBtn {
+    width: 100%;
+    background-color: #6366f1;
+    margin-bottom: 5px;
+}
+
+#mondayBtn:hover,
+#tuesdayBtn:hover,
+#wednesdayBtn:hover,
+#thursdayBtn:hover,
+#fridayBtn:hover,
+#saturdayBtn:hover,
+#sundayBtn:hover {
+    background-color: #3730a3;
+}
+
+#taskList {
+    margin-top: 20px;
+}
+
+#taskList div {
+    background-color: #f8fafc;
+    border: 2px solid #a5b4fc;
+    border-left: 7px solid #4f46e5;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 8px #cbd5e1;
+}
+
+#taskList div:hover {
+    box-shadow: 0 6px 15px #94a3b8;
+    transform: translateY(-3px);
+}
+
+#taskList h3 {
+    color: #312e81;
+    margin-top: 0;
+}
+
+#taskList p {
+    margin: 8px 0;
+}
+
+#taskList input {
+    width: 80%;
+}
+
+#taskList button {
+    margin-right: 8px;
+}
+
+#graphSection {
+    width: 90%;
+    margin: 0 auto 40px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px gray;
+    text-align: center;
+}
+
+#graphSection h2 {
+    margin-top: 0;
+}
+
+#weeklyButton {
+    background-color: #2563eb;
+    margin-right: 10px;
+}
+
+#weeklyButton:hover {
+    background-color: #1d4ed8;
+}
+
+#monthlyButton {
+    background-color: #9333ea;
+}
+
+#monthlyButton:hover {
+    background-color: #7e22ce;
+}
+
+#graph {
+    margin-top: 25px;
+    min-height: 250px;
+    border: 2px solid #c7d2fe;
+    border-radius: 12px;
+    padding: 20px;
+    background-color: #f8fafc;
+}

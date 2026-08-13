@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Weekly Task Planner</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <h1>📅 Weekly Task Planner</h1>
+
+    <div id="container">
+
+        <div id="left">
+            <h2 id="currentDay">Monday</h2>
+            <h2>Add a Task</h2>
+            <label>Task Name:</label>
+            <br>
+            <input type="text" id="taskName">
+            <br><br>
+            <label>Target Hours:</label>
+            <br>
+            <input type="number" id="targetHours">
+            <br><br>
+            <label>Task Details:</label>
+            <br>
+            <textarea id="taskDetails"></textarea>
+            <br><br>
+            <button id="addButton">➕ Add Task</button>
+            <div id="taskList"></div>
+
+        </div>
+
+        <div id="right">
+            
+            <h2>Choose Day</h2>
+            <button id="mondayBtn">Monday</button>
+            <button id="tuesdayBtn">Tuesday</button>
+            <button id="wednesdayBtn">Wednesday</button>
+            <button id="thursdayBtn">Thursday</button>
+            <button id="fridayBtn">Friday</button>
+            <button id="saturdayBtn">Saturday</button>
+            <button id="sundayBtn">Sunday</button>
+
+        </div>
+    </div>
+
+    <div id="graphSection">
+        <h2>📊 Progress Graph</h2>
+        <button id="weeklyButton">Weekly</button>
+        <button id="monthlyButton">Monthly</button>
+        <div id="graph"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
